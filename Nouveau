@@ -6,6 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <h1> Cours de plateformes et outils de developpemnet</h1>
+    <h2>Objectifs du cours</h2>
+    <ul>
+        <li> Decouvrir les outils de platesformes de developpement</li>
+        <li>Prendre en main quelques outils de developpement</li>
+        <li>Gagner en competences</li>
+    </ul>
 </body>
 </html>
